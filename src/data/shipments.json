@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "shipmentId": "SHIP12345",
+    "customerName": "Rahul Sharma",
+    "sender": "Delhi Warehouse",
+    "pickup": "Delhi Warehouse",
+    "drop": "Mumbai Hub",
+    "weight": "25 kg",
+    "status": "Pending",
+    "pickupCoords": { "latitude": 28.6139, "longitude": 77.209 },
+    "dropCoords": { "latitude": 19.076, "longitude": 72.8777 }
+  },
+  {
+    "id": "2",
+    "shipmentId": "SHIP67890",
+    "customerName": "Amit Kumar",
+    "sender": "Noida Center",
+    "pickup": "Noida Center",
+    "drop": "Pune Office",
+    "weight": "18 kg",
+    "status": "In Transit",
+    "pickupCoords": { "latitude": 28.5355, "longitude": 77.391 },
+    "dropCoords": { "latitude": 18.5204, "longitude": 73.8567 }
+  }
+]
